@@ -19,8 +19,7 @@ A6700 固件研究笔记。
 - [`isp/`](isp/) —— 索尼 av-cam ISP 固件研究 (not yet released)
 
 ## Ongoing
-- 照片 PPLUT
-- 快门角度
+- What's next?
   
 ## Already Done
 - 6K30
@@ -32,6 +31,8 @@ A6700 固件研究笔记。
 - 2K OpenGate
 - 5.7K & 4K OpenGate Test [`ArcaneLantern/a6700-opengate-test`](https://github.com/ArcaneLantern/a6700-open-gate-test)
 - 反挤压
+- 快门角度
+- 照片 PPLUT
 
 ## 已完成模块
 - 反挤压  
