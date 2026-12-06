@@ -33,6 +33,9 @@ A6700 固件研究笔记。
 - 反挤压
 - 快门角度
 - 照片 PPLUT
+- 对焦流程
+- 机内硬件 jpeg 解码
+
 
 ## 已完成模块
 - 反挤压  
@@ -42,7 +45,7 @@ A6700 固件研究笔记。
 - 波形图  
   <img width="400" alt="image" src="https://github.com/user-attachments/assets/99cf1ee6-1e0a-4090-a3fa-3500fa75d665" />
 - 6K、OpenGate、1080p超采热切换  
-  <img width="400" alt="image" src="https://github.com/user-attachments/assets/73f2e908-f39b-46e0-876b-f29020ea20ff" />  
+  <img width="400" alt="image" src="https://raw.githubusercontent.com/Himpq/Pilot/19422eb/modules/video_modes/assets/videoMode_menu.png" />  
 
 参见Pilot
 
