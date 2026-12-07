@@ -35,6 +35,8 @@ A6700 固件研究笔记。
 - 照片 PPLUT
 - 对焦流程
 - 机内硬件 jpeg 解码
+- 机内 HDR
+- 机内多重曝光
 
 
 ## 已完成模块
@@ -60,3 +62,7 @@ A6700 固件研究笔记。
 | *[`ArcaneLantern/a7iv-open-gate-test`](https://github.com/ArcaneLantern/a7iv-open-gate-test) | A7 IV OpenGate 与 5.7K 录制研究、Jiritsu 运行期补丁 |
 | *[`ArcaneLantern/a6700-opengate-test`](https://github.com/ArcaneLantern/a6700-open-gate-test) | a6700 5.7K & 4K Opengate |
 
+# Notice
+Documentation here is slower than Pilot — it takes time to turn research into write-ups.  
+We may slow down FireHydrant's update pace.  
+We hope everyone will abide by open-source licenses, so we can keep this community harmonious.
