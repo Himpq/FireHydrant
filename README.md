@@ -17,6 +17,7 @@ A6700 固件研究笔记。
 - [`bypass_sd_limit/`](bypass_sd_limit/) —— 卡速限制绕过
 - [`1080p_binning/`](1080p_binning) —— 1080p 超采样
 - [`isp/`](isp/) —— 索尼 av-cam ISP 固件研究 (not yet released)
+- [`videoplay/`](videoplay/) —— 视频回放与跨核 UIPC 控制链路
 
 ## Ongoing
 - What's next?
