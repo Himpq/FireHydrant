@@ -4,6 +4,8 @@ Himpq · 2026 年 12 月 14 日 · ILCE-6700 2.00
 
 4K 或 5.76K OpenGate 在拍照模式下保持启用时，切回视频待机会出现底部粉带和黑带。PAL 25p、50p 下可稳定复现。录制一小段视频，或从 LCD 切到 EVF 再切回来，画面会恢复，下一次从拍照切回视频时又会复发。
 
+<img src="assets/glitch_lv.png" width="600" alt="A6700 4K 25p 视频待机时，取景画面底部出现粉带和黑带">
+
 原因是 ZpdController 仍按原厂 16:9 窗口配置传感器接收端，覆盖了 SplitEEController 写入的 OpenGate 行数。修正三张 ZPD 表中的 7 个值（共 28 字节）后，相机沿用原厂模式切换流程即可正常取景。
 
 ## RAW 缓冲区对比
