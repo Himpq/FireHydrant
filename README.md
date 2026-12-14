@@ -6,7 +6,6 @@ A6700 固件研究笔记。
 
 ## 目录
 
-- [`opengate_glitch/`](opengate_glitch/) —— 4K / 5.76K OpenGate 拍照切回视频后取景画面底部的粉带与黑带
 - [`lens/`](lens/) —— 镜头状态数据
 - [`desqueeze_vdf/`](desqueeze_vdf/) —— 反挤压
 - [`DEVICE_CHANNEL.md`](DEVICE_CHANNEL.md) —— 相机通道与内存访问
