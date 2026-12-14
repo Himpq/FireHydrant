@@ -67,4 +67,5 @@ A6700 固件研究笔记。
 # Notice
 Documentation here is slower than Pilot — it takes time to turn research into write-ups.  
 We may slow down FireHydrant's update pace.  
-We hope everyone will abide by open-source licenses, so we can keep this community harmonious.
+
+[研究署名与引用 / Research attribution](NOTICE.md)
